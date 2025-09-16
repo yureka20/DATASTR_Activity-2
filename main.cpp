@@ -1,16 +1,27 @@
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main() {
-    string name = "Marmico Villanueva";
-    string course = "BSIT-2J";
-    string birthday = "March 21,2006";
-    string motto = "In a world where you can be anything, be kind";
+    string fullName, courseYrSec, birthday, motto;
 
-    cout << "Hi! I'm " << name << " of " << course 
+    cout << "Enter Full Name: ";
+    getline(cin, fullName);
+
+    cout << "Enter Course, Yr. & Sec.: ";
+    getline(cin, courseYrSec);
+
+    cout << "Enter Birthday: ";
+    getline(cin, birthday);
+
+    cout << "Enter Motto/Motivation in Life: ";
+    getline(cin, motto);
+    
+    cout << "\nHi! I'm " << fullName << " of " << courseYrSec 
          << ". Welcome to Data Structures and Algorithm!" << endl;
+
     cout << "My Birthday is on " << birthday 
-         << ", and my motto/motivation in life is " << motto << endl;
+         << ". and my motto/motivation in life is " << motto << endl;
 
     return 0;
 }
